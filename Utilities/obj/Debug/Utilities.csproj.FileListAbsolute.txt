@@ -1,0 +1,9 @@
+C:\Users\ivan0\source\repos\SuitePortales\Utilities\bin\Debug\Utilities.dll
+C:\Users\ivan0\source\repos\SuitePortales\Utilities\bin\Debug\Utilities.pdb
+C:\Users\ivan0\source\repos\SuitePortales\Utilities\bin\Debug\JWT.dll
+C:\Users\ivan0\source\repos\SuitePortales\Utilities\bin\Debug\Newtonsoft.Json.dll
+C:\Users\ivan0\source\repos\SuitePortales\Utilities\obj\Debug\Utilities.csproj.AssemblyReference.cache
+C:\Users\ivan0\source\repos\SuitePortales\Utilities\obj\Debug\Utilities.csproj.CoreCompileInputs.cache
+C:\Users\ivan0\source\repos\SuitePortales\Utilities\obj\Debug\Utilities.dll
+C:\Users\ivan0\source\repos\SuitePortales\Utilities\obj\Debug\Utilities.pdb
+C:\Users\ivan0\source\repos\SuitePortales\Utilities\obj\Debug\Utilities.csproj.Up2Date

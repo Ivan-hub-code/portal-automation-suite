@@ -1,0 +1,11 @@
+C:\Users\ivan0\source\repos\SuitePortales\Data\bin\Debug\Data.dll
+C:\Users\ivan0\source\repos\SuitePortales\Data\bin\Debug\Data.pdb
+C:\Users\ivan0\source\repos\SuitePortales\Data\bin\Debug\Dapper.dll
+C:\Users\ivan0\source\repos\SuitePortales\Data\bin\Debug\Newtonsoft.Json.dll
+C:\Users\ivan0\source\repos\SuitePortales\Data\bin\Debug\Entity.dll
+C:\Users\ivan0\source\repos\SuitePortales\Data\bin\Debug\Entity.pdb
+C:\Users\ivan0\source\repos\SuitePortales\Data\obj\Debug\Data.csproj.AssemblyReference.cache
+C:\Users\ivan0\source\repos\SuitePortales\Data\obj\Debug\Data.csproj.CoreCompileInputs.cache
+C:\Users\ivan0\source\repos\SuitePortales\Data\obj\Debug\Data.dll
+C:\Users\ivan0\source\repos\SuitePortales\Data\obj\Debug\Data.pdb
+C:\Users\ivan0\source\repos\SuitePortales\Data\obj\Debug\Data.csproj.Up2Date

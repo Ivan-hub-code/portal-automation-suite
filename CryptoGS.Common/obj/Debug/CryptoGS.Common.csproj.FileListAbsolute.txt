@@ -1,0 +1,17 @@
+C:\Users\ivan0\source\repos\SuitePortales\CryptoGS.Common\bin\Debug\CryptoGS.Common.dll
+C:\Users\ivan0\source\repos\SuitePortales\CryptoGS.Common\bin\Debug\CryptoGS.Common.pdb
+C:\Users\ivan0\source\repos\SuitePortales\CryptoGS.Common\obj\Debug\CryptoGS.Common.csproj.AssemblyReference.cache
+C:\Users\ivan0\source\repos\SuitePortales\CryptoGS.Common\obj\Debug\CryptoGS.Common.csproj.CoreCompileInputs.cache
+C:\Users\ivan0\source\repos\SuitePortales\CryptoGS.Common\obj\Debug\CryptoGS.Common.dll
+C:\Users\ivan0\source\repos\SuitePortales\CryptoGS.Common\obj\Debug\CryptoGS.Common.pdb
+C:\Users\ivan0\source\repos\SuitePortales\CryptoGS.Common\bin\Debug\System.Web.Mvc.dll
+C:\Users\ivan0\source\repos\SuitePortales\CryptoGS.Common\bin\Debug\System.Web.Razor.dll
+C:\Users\ivan0\source\repos\SuitePortales\CryptoGS.Common\bin\Debug\System.Web.Helpers.dll
+C:\Users\ivan0\source\repos\SuitePortales\CryptoGS.Common\bin\Debug\System.Web.WebPages.Deployment.dll
+C:\Users\ivan0\source\repos\SuitePortales\CryptoGS.Common\bin\Debug\System.Web.WebPages.Razor.dll
+C:\Users\ivan0\source\repos\SuitePortales\CryptoGS.Common\bin\Debug\System.Web.WebPages.dll
+C:\Users\ivan0\source\repos\SuitePortales\CryptoGS.Common\bin\Debug\Microsoft.Web.Infrastructure.dll
+C:\Users\ivan0\source\repos\SuitePortales\CryptoGS.Common\bin\Debug\Newtonsoft.Json.dll
+C:\Users\ivan0\source\repos\SuitePortales\CryptoGS.Common\bin\Debug\Entity.dll
+C:\Users\ivan0\source\repos\SuitePortales\CryptoGS.Common\bin\Debug\Entity.pdb
+C:\Users\ivan0\source\repos\SuitePortales\CryptoGS.Common\obj\Debug\CryptoGS.8BACC463.Up2Date

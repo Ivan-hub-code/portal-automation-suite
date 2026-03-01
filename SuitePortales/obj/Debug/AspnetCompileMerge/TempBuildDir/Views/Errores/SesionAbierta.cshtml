@@ -1,0 +1,126 @@
+﻿
+@{
+    Layout = null;
+
+}
+
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-nav-layout="vertical" data-vertical-style="overlay" data-theme-mode="light" data-header-styles="light" data-menu-styles="light" data-toggled="close">
+
+<head>
+
+    <!-- Meta Data -->
+    <meta charset="UTF-8">
+    <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title> Intermedia Mexico </title>
+
+    <!-- Favicon -->
+    <link rel="icon" href="https://www.intermediaweb.com.mx/img/apple-touch-icon.png" type="image/x-icon">
+
+    <!-- Main Theme Js -->
+    <script src="~/Content/assets/js/authentication-main.js"></script>
+
+    <!-- Bootstrap Css -->
+    <link id="style" href="~/Content/assets/libs/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Style Css -->
+    <link href="~/Content/assets/css/styles.min.css" rel="stylesheet">
+
+    <!-- Icons Css -->
+    <link href="~/Content/assets/css/icons.min.css" rel="stylesheet">
+
+
+</head>
+
+<body>
+
+
+
+    <div class="page error-bg" id="particles-js">
+        <!-- Start::error-page -->
+        <div class="error-page">
+            <div class="container">
+                <div class="text-center p-5 my-auto">
+                    <div class="row align-items-center justify-content-center h-100">
+                        <div class="col-xl-7">
+                            <img style="width:70%" src="~/img/Nuevos/Logo_SesionAbiertaBloqueo_1080x1080.svg" />
+                        </div>
+                        <div class="row justify-content-center mb-5">
+                            <div class="col-xl-6">
+                                <a onclick="terminaSesion()" class="btn btn-primary" style=" width: 90px">Acceder</a>
+                                <a href="../Login/Login" class="btn btn-danger" style=" width: 90px">Salir</a>
+                            </div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+    </div>
+    <script src="~/Scripts/jquery-3.7.1.js"></script>
+    <!-- Bootstrap JS -->
+    <script src="~/Content/assets/libs/bootstrap/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Particles JS -->
+    <script src="~/Content/assets/libs/particles.js/particles.js"></script>
+
+    <!-- Error JS -->
+    <script src="~/Content/assets/js/error.js"></script>
+    <script type="text/javascript">
+          var logoutUrl = '@Url.Action("Index", "Suite")';
+    </script>
+
+    <script>
+        function terminaSesion() {
+            var correo = localStorage["Correo"];
+
+            var servicio = '/Login/ActualizaSesion';
+            $.ajax({
+                type: "POST",
+                url: 'http://localhost/Suite/' + servicio,
+                data: JSON.stringify({ user: correo }),
+                contentType: "application/json; charset=utf-8",
+                dataType: "json",
+            }).done(function (val) {
+
+                var obj = val.Items;
+
+                if (obj.exito) {
+                    localStorage.setItem("Nombre", obj.data.Nombre + " " + obj.data.APaterno + " " + obj.data.AMaterno);
+                    localStorage.setItem("ID_ROL", obj.data.IdRol);
+                    localStorage.setItem("Correo", obj.data.Correo);
+                    localStorage.setItem('asp_SessionID', obj.data.asp_SessionID);
+                    if (localStorage["ynexMenu"] != "dark") {
+                        localStorage.setItem("ynexHeader", "color");
+                        localStorage.setItem("ynexMenu", "0, 107, 162");
+                    }
+
+                    //localStorage.setItem("ynexMenu", "color");
+                    //localStorage.setItem("primaryRGB", "0, 107, 162");
+                    //localStorage.setItem("bodyBgRGB", "150.81015535566212, 150.81015535566212, 150.81015535566212");
+                    //localStorage.setItem("bodylightRGB", "164.81015535566212, 164.81015535566212, 164.81015535566212");
+                    localStorage.setItem('jwt', obj.data.JWT);
+                    window.location.href = logoutUrl;
+                }
+                else {
+                    if (obj.error == "4") {
+
+                        window.location = urlProg + "Errores/SesionAbierta";
+                    } else {
+                        Swal.fire({
+                            icon: "error",
+                            title: "Oops...",
+                            text: obj.error
+                        });
+                    }
+                }
+
+            });
+        }
+    </script>
+
+</body>
+
+</html>

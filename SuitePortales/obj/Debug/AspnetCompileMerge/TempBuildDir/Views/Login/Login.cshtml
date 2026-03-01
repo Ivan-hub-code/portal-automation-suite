@@ -1,0 +1,94 @@
+﻿
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-nav-layout="vertical" data-vertical-style="overlay" data-theme-mode="light" data-header-styles="light" data-menu-styles="light" data-toggled="close">
+
+<head>
+
+    <!-- Meta Data -->
+    <meta charset="UTF-8">
+    <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title> Intermedia Mexíco Login </title>
+
+    <!-- Favicon -->
+    <link rel="icon" href="https://www.intermediaweb.com.mx/img/apple-touch-icon.png" type="image/x-icon">
+
+    <!-- Main Theme Js -->
+    <script src="~/Content/assets/js/authentication-main.js"></script>
+
+    <!-- Bootstrap Css -->
+    <link id="style" href="~/Content/assets/libs/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Style Css -->
+    <link href="~/Content/assets/css/styles.min.css" rel="stylesheet">
+
+    <!-- Icons Css -->
+    <link href="~/Content/assets/css/icons.min.css" rel="stylesheet">
+
+
+</head>
+
+<body>
+    <div class="container">
+        <div class="row justify-content-center align-items-center authentication authentication-basic h-100">
+            <div class="col-xxl-4 col-xl-5 col-lg-5 col-md-6 col-sm-8 col-12">
+                <div class="my-5 d-flex justify-content-center">
+                    <a href="index.html">
+                        <img src="https://www.intermediaweb.com.mx/img/logointermedia.svg" alt="logo" class="desktop-logo">
+                        <img src="https://www.intermediaweb.com.mx/img/logointermedia.svg" alt="logo" class="desktop-dark">
+                    </a>
+                </div>
+                <div class="card custom-card">
+                    <div class="card-body p-5">
+                        <p class="h5 fw-semibold mb-2 text-center">Sign In</p>
+                        <div class="row gy-3">
+                            <div class="col-xl-12">
+                                <label for="signin-username" class="form-label text-default">Correo</label>
+                                <input type="text" class="form-control form-control-lg" id="signin-correo" placeholder="Correo">
+                            </div>
+                            <div class="col-xl-12 mb-2">
+                                <label for="signin-password" class="form-label text-default d-block">Contraseña<a href="reset-password-basic.html" class="float-end text-danger">Contraseña olvidada ?</a></label>
+                                <div class="input-group">
+                                    <input type="password" class="form-control form-control-lg" id="signin-password" placeholder="password">
+                                    <button class="btn btn-light" type="button" onclick="createpassword('signin-password',this)" id="button-addon2"><i class="ri-eye-off-line align-middle"></i></button>
+                                </div>
+                            </div>
+                            <div class="col-xl-12 d-grid mt-2">
+                                <button class="btn btn-lg btn-primary" onclick="Login()">Iniciar sesión</button>
+                            </div>
+                        </div>
+
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+ 
+    <script src="~/Scripts/jquery-3.7.1.js"></script>
+    <script type="text/javascript">
+          var logoutUrl = '@Url.Action("Index", "Suite")';
+    </script>
+    <!-- Bootstrap JS -->
+    <script src="~/Content/assets/libs/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <!-- Sweetalerts JS -->
+    <!-- Sweetalerts JS -->
+    <script src="~/Content/assets/libs/sweetalert2/sweetalert2.min.js"></script>
+    <link href="~/Content/assets/libs/sweetalert2/sweetalert2.min.css" rel="stylesheet" />
+
+    <script src="~/Scripts/Seguridad/RSA-Segurity.js"></script>
+    <script src="~/Scripts/Seguridad/Sanitisado.js"></script>
+
+    <!-- Show Password JS -->
+    <script src="~/Content/assets/js/show-password.js"></script>
+
+    <script src="~/Scripts/Login/Login.js"></script>
+</body>
+
+</html>
+
